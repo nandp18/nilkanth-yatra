@@ -113,6 +113,8 @@ const RELIEF = ['interpolate', ['linear'], ['elevation'],
   2500, '#bb9479', 3500, '#a68b7f', 4500, '#b4aaa4', 5300, '#e3dfda', 6200, '#ffffff'];
 
 const REDUCED_MOTION = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Same test as the stacked layout in app.css: phones, and tablets held upright
+const STACKED = matchMedia('(max-width: 820px), (orientation: portrait) and (max-width: 1100px)');
 // Quality tier. 'low' on touch-first phones and on devices with few cores or little
 // memory; ?quality=low|high in the URL overrides it. Low renders at 1.5x while the
 // camera moves, drops contour labels in motion and starts with weather effects off.
@@ -469,7 +471,7 @@ function setActive(i) {
   $('card-num').textContent = s.n;
   $('card-region').textContent = REGIONS[s.region];
   $('card-name').textContent = s.name;
-  const narrow = innerWidth <= 820;
+  const narrow = STACKED.matches;
   fitText($('card-name'), narrow ? 26 : 32, narrow ? 18 : 22);
   $('card-alt').textContent = [s.alt, s.approx && 'location approximate'].filter(Boolean).join(' · ');
   $('card-note').textContent = s.note || '';

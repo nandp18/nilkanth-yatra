@@ -161,8 +161,9 @@ body.busy .sheet svg { opacity: .3; filter: blur(2px) saturate(.6); }
 .caption .status::before { content: ' · '; color: var(--rule); }
 .hint { max-width: 640px; text-align: center; color: var(--muted); font-size: 12px; line-height: 1.6; margin: 8px 0 0; }
 
-/* narrow screens: the chooser stacks above the sheet, cards in a scrolling row */
-@media (max-width: 860px) {
+/* phones: the chooser stacks above the sheet, cards in a scrolling row. Tablets, upright
+   included, keep the chooser beside the sheet, which is tall and fits the space beside it */
+@media (max-width: 700px) {
   .studio { grid-template-columns: 1fr; }
   .panel { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--rule); padding: 16px; }
   .cards { display: flex; overflow-x: auto; gap: 10px; padding-bottom: 6px; scroll-snap-type: x mandatory; }
