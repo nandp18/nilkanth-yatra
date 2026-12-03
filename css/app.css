@@ -492,6 +492,22 @@ input[type=range].thin::-moz-range-thumb { width: 10px; height: 10px; border-rad
   #panel { flex-basis: 42%; height: 42%; }
   #timeline { bottom: calc(42% + var(--s3)); }
 }
+/* Home-screen app on iPad and iPhone: keep the panel's last line above the home bar */
+#panel { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Touch screens: controls sized for a fingertip (Apple asks for about 44 px) */
+@media (pointer: coarse) {
+  .transport button { min-height: 44px; }
+  .transport .icon { width: 44px; flex-basis: 44px; }
+  .seg button { min-height: 36px; }
+  .chip span { min-height: 36px; box-sizing: border-box; }
+  .maplibregl-ctrl-group button { width: 40px; height: 40px; }
+  #stop-list .stop { min-height: 44px; box-sizing: border-box; }
+}
+/* No hover on touch: the first tap on a marker shows its name, the second opens the stop */
+.stop-marker.peek .tip { opacity: 1; transform: translate(-50%, 0); }
+.stop-marker.peek { z-index: 5; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
