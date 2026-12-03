@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">Nilkanth Yatra</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf2"/><stop offset="1" stop-color="#f5e6cf"/>
+    </linearGradient>
+    <!-- a small bare right foot, toes up, centred on its own origin -->
+    <g id="f">
+      <path d="M0 9C-3 9-4 7-4 4.5C-4 2-2.6 1-2.6-1C-2.6-3-4-4-4-6.5C-4-9-2-10 .5-10C3-10 4.5-8.5 4.4-6C4.3-3.5 3-2 3 1C3 4 3.3 9 0 9Z"/>
+      <circle cx="-2.6" cy="-13" r="1.9"/><circle cx=".5" cy="-14" r="1.4"/><circle cx="3" cy="-12.6" r="1.2"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- India (Natural Earth, public domain, India's view of its borders) and Nepal -->
+  <path d="M330.2 177.1L329.1 198.7L318.9 199.6L315.3 196.1L310.7 198.6L298.5 196.4L295.3 192.1L289.8 193.5L274.9 182.2L263.3 185.0L256.0 182.5L255.0 179.5L243.6 177.2L218.4 161.6L223.1 148.8L230.2 142.0L234.8 145.0L240.3 139.0L246.8 140.2L247.7 144.3L261.8 150.8L266.7 157.3L274.5 156.2L279.5 164.0L289.3 166.1L288.6 170.6L296.6 170.0L300.4 176.6L303.0 172.6L306.8 176.3L310.0 173.4L316.9 177.6Z" fill="#f6c99b" opacity=".55"/>
+  <path d="M203.0 94.7L210.4 96.7L208.7 100.5L212.7 104.5L203.3 110.2L200.5 106.0L195.6 107.2L200.6 115.9L200.6 125.7L205.9 123.7L209.7 129.9L215.9 130.9L221.1 134.2L220.4 136.8L231.8 142.0L223.1 148.8L218.5 162.5L243.6 177.2L255.0 179.5L256.0 182.5L263.3 185.0L274.9 182.2L281.6 185.3L282.1 189.5L291.0 193.8L295.5 192.1L298.5 196.4L328.6 199.3L329.9 176.0L336.7 173.4L340.3 177.1L338.6 187.6L343.7 192.6L382.1 192.8L384.8 191.6L385.0 185.5L378.3 182.0L377.8 177.2L391.8 177.2L402.0 166.0L410.5 164.8L419.8 155.4L430.4 159.5L436.3 154.8L443.9 156.0L441.8 161.0L445.4 160.2L447.4 164.4L443.3 168.7L454.5 169.5L457.9 175.1L451.0 181.0L454.6 188.6L448.9 184.5L441.1 186.0L427.0 195.7L427.4 204.1L419.9 213.8L421.3 219.3L413.3 236.7L401.9 233.7L402.8 247.6L399.6 249.0L400.0 260.6L395.9 265.1L393.3 262.1L391.8 264.8L387.4 239.0L382.7 238.7L378.1 250.3L375.4 245.6L374.3 248.0L371.9 240.1L375.0 233.1L382.1 232.3L386.9 221.3L390.5 220.8L384.3 217.0L353.7 215.5L351.4 201.5L349.8 205.4L347.0 204.8L343.0 199.1L337.7 200.9L333.7 195.7L335.4 199.5L329.7 207.3L342.1 215.5L334.6 216.9L328.8 225.0L338.7 230.3L336.0 239.8L339.2 242.2L338.2 245.8L341.8 246.5L340.1 249.9L343.4 262.2L341.0 264.9L343.5 270.1L340.4 267.9L338.3 270.7L337.7 261.4L336.4 271.0L335.4 265.1L332.0 271.1L331.3 261.9L327.2 258.1L330.8 263.1L313.6 274.5L313.0 282.6L315.3 283.8L306.8 294.3L303.0 292.1L304.6 295.6L293.7 299.2L294.9 296.1L290.8 297.5L288.8 302.0L295.0 298.9L283.5 306.9L274.8 319.6L250.7 337.3L249.8 345.2L235.4 348.9L231.9 357.2L230.3 353.4L229.1 358.1L227.2 355.2L221.8 358.3L218.6 380.6L222.3 392.0L219.9 387.7L218.7 389.4L222.5 395.6L213.5 424.0L215.6 423.3L216.0 438.9L208.1 439.5L202.9 451.2L210.4 455.9L204.0 454.1L196.0 456.7L191.1 467.7L183.5 472.0L170.2 459.5L166.0 439.8L146.5 401.2L140.9 376.6L127.4 352.8L119.2 313.9L122.0 308.9L120.7 306.7L118.0 309.9L118.2 304.5L121.9 305.9L117.9 303.5L119.5 301.2L116.3 296.4L120.5 282.9L115.2 273.6L123.0 268.0L115.0 269.4L117.5 264.5L114.3 264.8L120.1 260.4L109.4 260.3L111.6 263.2L107.3 267.4L111.5 270.0L108.8 276.3L90.0 283.5L65.1 260.0L66.9 257.2L68.8 260.3L82.2 256.0L86.7 248.0L74.0 253.1L64.1 249.2L57.9 242.9L63.4 236.4L54.1 240.4L55.7 235.6L62.1 235.1L62.4 229.7L79.3 232.1L85.5 228.6L90.2 231.2L94.7 228.5L88.8 209.6L83.2 209.2L80.6 205.1L81.9 196.9L72.9 193.8L73.3 188.0L84.5 174.8L91.2 179.4L105.6 175.6L112.3 163.5L120.2 159.4L126.3 146.2L134.2 142.4L133.0 139.6L144.1 129.0L142.6 117.9L153.8 111.4L144.5 108.3L144.3 102.8L139.8 103.9L129.8 98.6L127.2 77.8L136.7 69.1L131.2 67.4L131.9 62.8L125.4 61.7L122.4 57.6L114.5 57.2L115.5 51.9L122.3 45.3L133.3 45.1L131.0 42.4L144.2 40.0L158.9 44.9L183.7 63.5L208.1 56.1L218.0 58.1L222.5 63.5L218.6 75.5L211.4 79.2L209.7 85.2L202.8 85.8Z" fill="#f6c99b"/>
+  <!-- the Van Vicharan, 1792–1799, in footsteps: Chhapaiya to Loj through the 65 stops -->
+  <circle cx="82.5" cy="276.8" r="8" fill="none" stroke="#d2600f" stroke-width="4"/>
+  <g fill="#d2600f">
+    <use href="#f" transform="translate(229.5 193.7) rotate(-69) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(210.1 164.0) rotate(-43) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(195.6 137.0) rotate(67) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(230.8 141.9) rotate(84) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(213.3 136.2) rotate(-87) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(230.9 165.6) rotate(131) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(258.8 183.8) rotate(54) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(272.7 173.9) rotate(210) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(287.2 183.4) rotate(107) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(318.7 193.6) rotate(131) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(340.2 221.5) rotate(111) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(372.4 210.1) rotate(71) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(406.7 206.2) rotate(61) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(429.5 179.9) rotate(57) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(424.5 176.1) rotate(252) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(398.0 246.9) rotate(199) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(366.3 246.5) rotate(-72) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(335.0 248.9) rotate(249) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(323.9 267.5) rotate(228) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(303.8 295.4) rotate(237) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(270.1 304.4) rotate(236) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(249.8 332.5) rotate(232) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(218.5 347.9) rotate(217) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(214.1 382.5) rotate(197) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(196.7 412.4) rotate(188) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(206.8 443.0) rotate(152) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(197.5 444.9) rotate(4) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(205.5 444.3) rotate(203) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(181.4 467.0) rotate(228) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(161.2 451.2) rotate(-17) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(169.9 418.1) rotate(10) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(165.4 384.1) rotate(7) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(167.3 350.5) rotate(-38) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(135.9 333.6) rotate(-40) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(144.3 304.5) rotate(40) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(159.7 274.0) rotate(45) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(138.6 285.3) rotate(238) scale(1.31 1.05)"/>
+    <use href="#f" transform="translate(120.9 277.2) rotate(4) scale(-1.31 1.05)"/>
+    <use href="#f" transform="translate(107.8 257.6) rotate(246) scale(1.31 1.05)"/>
+  </g>
+</svg>
