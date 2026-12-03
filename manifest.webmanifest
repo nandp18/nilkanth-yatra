@@ -3,12 +3,24 @@
   "short_name": "Nilkanth Yatra",
   "description": "Nilkanth Varni's Van Vicharan, 1792–1799, mapped stop by stop.",
   "start_url": "./",
-  "display": "browser",
+  "display": "standalone",
   "background_color": "#fffaf2",
   "theme_color": "#fffaf2",
   "icons": [
-    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "assets/logo-mark.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/logo-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ]
 }

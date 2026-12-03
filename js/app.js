@@ -113,6 +113,7 @@ const RELIEF = ['interpolate', ['linear'], ['elevation'],
   2500, '#bb9479', 3500, '#a68b7f', 4500, '#b4aaa4', 5300, '#e3dfda', 6200, '#ffffff'];
 
 const REDUCED_MOTION = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NO_HOVER = matchMedia('(hover: none)').matches;
 // Same test as the stacked layout in app.css: phones, and tablets held upright
 const STACKED = matchMedia('(max-width: 820px), (orientation: portrait) and (max-width: 1100px)');
 // Quality tier. 'low' on touch-first phones and on devices with few cores or little
@@ -387,7 +388,19 @@ const stopMarkers = STOPS.map((s, i) => {
   el.innerHTML = `<div class="disc">${s.n}</div><div class="tip">${s.n} · ${s.name}</div>` +
     `<div class="slabel"><b>${s.name}</b><small></small></div>` +
     (s.key ? `<div class="mlabel">${s.key}</div>` : '');
-  el.addEventListener('click', (e) => { e.stopPropagation(); jumpTo(i); });
+  el.addEventListener('click', (e) => {
+    e.stopPropagation();
+    // On touch there is no hover: a first tap shows the stop's name, a second opens it.
+    // Stops whose name is already on the map open at once.
+    const named = el.querySelector('.slabel.on') || (s.key && el.querySelector('.mlabel')?.offsetParent);
+    if (NO_HOVER && !named && !el.classList.contains('peek')) {
+      document.querySelectorAll('.stop-marker.peek').forEach((m) => m.classList.remove('peek'));
+      el.classList.add('peek');
+      return;
+    }
+    el.classList.remove('peek');
+    jumpTo(i);
+  });
   return new FlatMarker({ element: el }).setLngLat([s.lon, s.lat]).addTo(map);
 });
 const cullable = stopMarkers.map((m, i) => ({ m, kind: 'stop', ll: stopCoords[i] }));
@@ -1052,6 +1065,21 @@ window.addEventListener('keydown', (e) => {
   if (e.code === 'ArrowRight') ui.next.click();
   if (e.code === 'ArrowLeft') ui.prev.click();
 });
+// Swipe the stop card sideways to step through the journey (touch screens)
+{
+  let t0 = null;
+  ui.card.addEventListener('touchstart', (e) => {
+    t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+  }, { passive: true });
+  ui.card.addEventListener('touchend', (e) => {
+    if (!t0) return;
+    const dx = e.changedTouches[0].clientX - t0.x, dy = e.changedTouches[0].clientY - t0.y;
+    t0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) (dx < 0 ? ui.next : ui.prev).click();
+  });
+}
+// A tap on the map clears a marker's name shown by a first tap
+map.on('click', () => document.querySelectorAll('.stop-marker.peek').forEach((m) => m.classList.remove('peek')));
 // Stop the tour if the user grabs the map
 ['mousedown', 'touchstart', 'wheel'].forEach((ev) =>
   map.getCanvasContainer().addEventListener(ev, () => playing && setPlaying(false), { passive: true }));
